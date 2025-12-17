@@ -1,0 +1,5 @@
+EbookLib
+beautifulsoup4
+PyQt6
+requests
+pyjwt
